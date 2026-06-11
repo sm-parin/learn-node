@@ -1,0 +1,24 @@
+{
+  "name": "dev-tinder",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/sm-parin/learn-node#readme",
+  "bugs": {
+    "url": "https://github.com/sm-parin/learn-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sm-parin/learn-node.git"
+  },
+  "license": "ISC",
+  "author": "Parin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
